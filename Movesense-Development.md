@@ -48,3 +48,8 @@ The latest version is bugged so we use an older one.
 `ninja dfupkg`
 
 You should get a hex file in a zip
+
+# OVA Update 
+
+1. Download the android app "Movesense DFU" or get their Showcase app from bitbucket. 
+2. Select the zip file you compiled and pair up with the device and press proceed. 
