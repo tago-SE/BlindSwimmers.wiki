@@ -3,13 +3,21 @@ Steps
 
 #### 2. Download & Start VirtualBox
 
-#### 2. goto new empty directory, write "vagrant init ubuntu/bionic64". That generates a Vagrantfile. copy paste the contents inside movesenses own Vagrant file you can see in it's repository. Do not include config.vm.box = 'ubuntu/amd64'. It needs to remain as config.vm.box = 'ubuntu/bionic64'. So copy paste everything except that part.
+#### 2. Vagrant file configuration 
 
-#### 3. Type 'vagrant up', that will pull an ubuntu virtual machine, which you can also see in the VM application. But do not access it
+Goto new empty directory, write "vagrant init ubuntu/bionic64". That generates a Vagrantfile. copy paste the contents inside movesenses own Vagrant file you can see in it's repository. Do not include config.vm.box = 'ubuntu/amd64'. It needs to remain as config.vm.box = 'ubuntu/bionic64'. So copy paste everything except that part.
 
-#### 4. Type 'vagrant ssh', you will be in the shell of the Ubuntu you pulled.
+#### 3. Run vagrant on virtual-box
 
-#### 5. Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
+Type 'vagrant up', that will pull an ubuntu virtual machine, which you can also see in the VM application. But do not access it
+
+#### 4. Enter the Vagrant-shell
+
+Type 'vagrant ssh', you will be in the shell of the Ubuntu you pulled.
+
+#### 5. No files should be missing...
+
+Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
 
 #### 6. Clone the repository and change version to 1.8.1
 
