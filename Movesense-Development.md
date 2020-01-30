@@ -1,5 +1,3 @@
-Developer Environment
-
 Steps
 1.) Download & install Vagrant
 
@@ -12,14 +10,14 @@ Steps
 5.) Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
 
 6.) Git clone version 1.8 of movesense source code on bitbucket. git clone https://bitbucket.org/suunto/movesense-device-lib.git. Don't use the recent version. Try 'git checkout tags/<tag_name>' See tags in bitbucket, again it's 1.8
-7.)
 
+7.)
 Get in the directory.
 
-`cd movesense-device-lib`
-`mkdir myBuild`
-`cd myBuild`
-`cmake -G Ninja -DMOVESENSE_CORE_LIBRARY=../MovesenseCoreLib/ -DCMAKE_TOOLCHAIN_FILE=../MovesenseCoreLib/toolchain/gcc-nrf52.cmake -DCMAKE_BUILD_TYPE=Release ../samples/blinky_app/`
-`ninja dfupkg`
+cd movesense-device-lib
+mkdir myBuild
+cd myBuild
+cmake -G Ninja -DMOVESENSE_CORE_LIBRARY=../MovesenseCoreLib/ -DCMAKE_TOOLCHAIN_FILE=../MovesenseCoreLib/toolchain/gcc-nrf52.cmake -DCMAKE_BUILD_TYPE=Release ../samples/blinky_app/
+ninja dfupkg
 
 You should get a hex file in a zip
