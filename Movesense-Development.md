@@ -13,11 +13,15 @@ Steps
 
 6. Clone the repository and change version to 1.8.1
 
-> git init 
-> git clone https://bitbucket.org/suunto/movesense-device-lib.git 
-> cd  movesense-device-lib
+`git init `
 
+`git clone https://bitbucket.org/suunto/movesense-device-lib.git `
 
+`cd  movesense-device-lib`
+
+`git tag -l`
+
+`git checkout release_1.8.1`
 
 
 Don't use the recent version. Try 'git checkout tags/<tag_name>' See tags in bitbucket, again it's 1.8
