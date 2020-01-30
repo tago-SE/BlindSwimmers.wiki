@@ -10,11 +10,11 @@ Goto new empty directory, write "vagrant init ubuntu/bionic64". That generates a
 
 #### 3. Run vagrant on virtual-box
 
-Type 'vagrant up', that will pull an ubuntu virtual machine, which you can also see in the VM application. But do not access it
+Type `vagrant up`, that will pull an ubuntu virtual machine, which you can also see in the VM application. But do not access it
 
 #### 4. Enter the Vagrant-shell
 
-Type 'vagrant ssh', you will be in the shell of the Ubuntu you pulled.
+Type `vagrant ssh`, you will be in the shell of the Ubuntu you pulled.
 
 #### 5. No files should be missing...
 
