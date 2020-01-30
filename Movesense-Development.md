@@ -6,7 +6,7 @@
 
 #### 2. Vagrant file configuration 
 
-Goto new empty directory, write "vagrant init ubuntu/bionic64". That generates a Vagrantfile. copy paste the contents inside movesenses own Vagrant file you can see in it's repository. Do not include config.vm.box = 'ubuntu/amd64'. It needs to remain as config.vm.box = 'ubuntu/bionic64'. So copy paste everything except that part.
+Goto new empty directory, write `vagrant init ubuntu/bionic64`. That generates a Vagrantfile. copy paste the contents inside movesenses own Vagrant file you can see in it's repository. Do not include config.vm.box = 'ubuntu/amd64'. It needs to remain as config.vm.box = 'ubuntu/bionic64'. So copy paste everything except that part.
 
 #### 3. Run vagrant on virtual-box
 
