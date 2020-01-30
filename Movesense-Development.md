@@ -51,7 +51,7 @@ You should get a hex file in a zip
 
 #### 8. Exit the shell 
 
-You can exit the shell using `exit`
+You can exit the shell using the `exit` command.
 
 # OVA Update 
 
