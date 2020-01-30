@@ -17,8 +17,11 @@ Steps
 Get in the directory.
 
 cd movesense-device-lib
+
 mkdir myBuild
+
 cd myBuild
+
 cmake -G Ninja -DMOVESENSE_CORE_LIBRARY=../MovesenseCoreLib/ -DCMAKE_TOOLCHAIN_FILE=../MovesenseCoreLib/toolchain/gcc-nrf52.cmake -DCMAKE_BUILD_TYPE=Release ../samples/blinky_app/
 ninja dfupkg
 
