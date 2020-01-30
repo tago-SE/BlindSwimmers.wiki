@@ -11,10 +11,10 @@ Steps
 
 5. Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
 
-6. Clone the repository and change version
-git init 
+6. Clone the repository and change version to 1.8.1
 
-Git clone version 1.8 of movesense source code on bitbucket. git clone https://bitbucket.org/suunto/movesense-device-lib.git. 
+`git init `
+`git clone https://bitbucket.org/suunto/movesense-device-lib.git `
 
 Don't use the recent version. Try 'git checkout tags/<tag_name>' See tags in bitbucket, again it's 1.8
 
