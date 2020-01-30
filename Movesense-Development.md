@@ -49,6 +49,10 @@ The latest version is bugged so we use an older one.
 
 You should get a hex file in a zip
 
+#### 8. Exit the shell 
+
+You can exit the shell using <exit>
+
 # OVA Update 
 
 1. Download the android app "Movesense DFU" or get their Showcase app from bitbucket. 
