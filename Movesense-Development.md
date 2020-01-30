@@ -11,7 +11,9 @@ Steps
 
 5. Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
 
-6. Clone the repository and change version to 1.8.1
+### 6. Clone the repository and change version to 1.8.1
+
+The latest version is bugged so we use an older one. 
 
 `git init `
 
@@ -23,8 +25,6 @@ Steps
 
 `git checkout release_1.8.1`
 
-
-Don't use the recent version. Try 'git checkout tags/<tag_name>' See tags in bitbucket, again it's 1.8
 
 7.
 Get in the directory.
