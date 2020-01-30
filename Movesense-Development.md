@@ -1,4 +1,5 @@
-Steps
+# Movesense Development Enviroment 
+
 #### 1. Download & install Vagrant 
 
 #### 2. Download & Start VirtualBox
@@ -36,13 +37,14 @@ The latest version is bugged so we use an older one.
 
 #### 7. Build the program
 
-cd movesense-device-lib
+`cd movesense-device-lib`
 
-mkdir myBuild
+`mkdir myBuild`
 
-cd myBuild
+`cd myBuild`
 
-cmake -G Ninja -DMOVESENSE_CORE_LIBRARY=../MovesenseCoreLib/ -DCMAKE_TOOLCHAIN_FILE=../MovesenseCoreLib/toolchain/gcc-nrf52.cmake -DCMAKE_BUILD_TYPE=Release ../samples/blinky_app/
-ninja dfupkg
+`cmake -G Ninja -DMOVESENSE_CORE_LIBRARY=../MovesenseCoreLib/ -DCMAKE_TOOLCHAIN_FILE=../MovesenseCoreLib/toolchain/gcc-nrf52.cmake -DCMAKE_BUILD_TYPE=Release ../samples/blinky_app/`
+
+`ninja dfupkg`
 
 You should get a hex file in a zip
