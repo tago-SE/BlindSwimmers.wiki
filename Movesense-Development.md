@@ -17,6 +17,9 @@ Steps
 
 `git clone https://bitbucket.org/suunto/movesense-device-lib.git `
 
+`cd  movesense-device-lib`
+
+
 Don't use the recent version. Try 'git checkout tags/<tag_name>' See tags in bitbucket, again it's 1.8
 
 7.
