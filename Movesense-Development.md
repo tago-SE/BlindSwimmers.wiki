@@ -1,17 +1,17 @@
 Steps
-1. Download & install Vagrant 
+#### 1. Download & install Vagrant 
 
-2. Download & Start VirtualBox
+#### 2. Download & Start VirtualBox
 
-2. goto new empty directory, write "vagrant init ubuntu/bionic64". That generates a Vagrantfile. copy paste the contents inside movesenses own Vagrant file you can see in it's repository. Do not include config.vm.box = 'ubuntu/amd64'. It needs to remain as config.vm.box = 'ubuntu/bionic64'. So copy paste everything except that part.
+#### 2. goto new empty directory, write "vagrant init ubuntu/bionic64". That generates a Vagrantfile. copy paste the contents inside movesenses own Vagrant file you can see in it's repository. Do not include config.vm.box = 'ubuntu/amd64'. It needs to remain as config.vm.box = 'ubuntu/bionic64'. So copy paste everything except that part.
 
-3. Type 'vagrant up', that will pull an ubuntu virtual machine, which you can also see in the VM application. But do not access it
+#### 3. Type 'vagrant up', that will pull an ubuntu virtual machine, which you can also see in the VM application. But do not access it
 
-4. Type 'vagrant ssh', you will be in the shell of the Ubuntu you pulled.
+#### 4. Type 'vagrant ssh', you will be in the shell of the Ubuntu you pulled.
 
-5. Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
+#### 5. Because of the tools specified in the Vagrant file, you shouldn't need to bother installing all the tools needed manually. But if there's certain stuff missing, see movesense's #README file and download all the tools needed (CMake, Ninja etc).
 
-### 6. Clone the repository and change version to 1.8.1
+#### 6. Clone the repository and change version to 1.8.1
 
 The latest version is bugged so we use an older one. 
 
@@ -26,8 +26,7 @@ The latest version is bugged so we use an older one.
 `git checkout release_1.8.1`
 
 
-7.
-Get in the directory.
+#### 7. Build the program
 
 cd movesense-device-lib
 
