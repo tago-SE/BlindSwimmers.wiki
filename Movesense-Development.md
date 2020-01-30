@@ -13,9 +13,9 @@ Steps
 
 6. Clone the repository and change version to 1.8.1
 
-`git init 
-git clone https://bitbucket.org/suunto/movesense-device-lib.git 
-cd  movesense-device-lib`
+> git init 
+> git clone https://bitbucket.org/suunto/movesense-device-lib.git 
+> cd  movesense-device-lib
 
 
 
